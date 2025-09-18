@@ -13,3 +13,10 @@ def aire_rectangle(longueur, largeur):
     return longueur * largeur
 
 print("Aire du rectangle (L=4, l=3) :", aire_rectangle(4,3))
+
+
+def volume_cylindre(rayon, hauteur):
+    return aire_cercle(rayon) * hauteur
+
+print("Volume du cylindre (r=5, h=10) :",
+volume_cylindre(5,10))
